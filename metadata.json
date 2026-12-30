@@ -1,0 +1,6 @@
+{
+  "name": "Vista",
+  "description": "Global Tech, Crypto & Market Insights. Independent reviews, OTC desk benchmarks, and verified exchange referral offers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
